@@ -132,7 +132,7 @@ body{
 .dot.yellow{ background:#ffd24a; }
 .dot.red{ background:#e63946; }
 
-.chart-holder{ position: relative; width:130px; height:130px; display:flex; align-items:center; justify-content:center; margin-left: 120px;}
+.chart-holder{ position: relative; width:130px; height:130px; display:flex; align-items:center; justify-content:center; margin-left: 150px;}
 .chart-holder canvas{ max-width:130px; max-height:130px; }
 
 /* donut center overlay */
@@ -180,4 +180,5 @@ body{
   .chart-holder{ width:140px; height:140px; }
   .donut-center{ font-size:18px; }
   .left, .right{ min-height: auto; }
+
 }
